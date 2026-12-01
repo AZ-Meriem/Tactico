@@ -3,7 +3,7 @@
 An unsupervised machine learning project that analyzes match event data to discover how football teams actually play, and simulates how different tactical styles match up against each other.
 
 If you want the full math, formulas, and statistical proofs, check out **[`METHODOLOGY.pdf`](METHODOLOGY.pdf)** or **[`METHODOLOGY.md`](METHODOLOGY.md)**.  
-You can also try the **[Live Interactive Web App](https://streamlit.app)**.
+You can also try the **[Live Interactive Web App](https://tactico-ml.streamlit.app/)**.
 
 ---
 
