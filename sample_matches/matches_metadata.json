@@ -1,0 +1,62 @@
+[
+  {
+    "match_id": 18236,
+    "label": "UCL Final 2011: Barcelona 3 - 1 Manchester United (Guardiola Masterclass)",
+    "has_events": true,
+    "has_360": false
+  },
+  {
+    "match_id": 3869685,
+    "label": "FIFA World Cup 2022 Final: Argentina 3 - 3 France (Lusail Classic, 360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  },
+  {
+    "match_id": 3895052,
+    "label": "Bundesliga 2023/24: Bayer Leverkusen 3 - 2 RB Leipzig (Alonso Unbeaten, 360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  },
+  {
+    "match_id": 3788741,
+    "label": "UEFA Euro 2020 Opener: Turkey 0 - 3 Italy (Mancini High Press, 360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  },
+  {
+    "match_id": 3749493,
+    "label": "Premier League 2003/04: Arsenal 2 - 1 Everton (Wenger Invincibles Season)",
+    "has_events": true,
+    "has_360": false
+  },
+  {
+    "match_id": 3943043,
+    "label": "UEFA Euro 2024 Final: Spain 2 - 1 England (360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  },
+  {
+    "match_id": 3942226,
+    "label": "UEFA Euro 2024 QF: Spain 2 - 1 Germany (360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  },
+  {
+    "match_id": 69299,
+    "label": "La Liga 2010/11 El Clasico: Barcelona 5 - 0 Real Madrid",
+    "has_events": true,
+    "has_360": false
+  },
+  {
+    "match_id": 3869321,
+    "label": "FIFA World Cup 2022 QF: Netherlands 2 - 2 Argentina (360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  },
+  {
+    "match_id": 3869354,
+    "label": "FIFA World Cup 2022 QF: England 1 - 2 France (360-Enabled)",
+    "has_events": true,
+    "has_360": true
+  }
+]

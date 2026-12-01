@@ -1,0 +1,37 @@
+cluster_a,archetype_a,cluster_b,archetype_b,sample_size_n,mean_delta_nsxg,mean_field_tilt
+0,High-Variance Chasing & Chaos Press,0,High-Variance Chasing & Chaos Press,134,0.0,0.5
+0,High-Variance Chasing & Chaos Press,1,Vertical Transition & Direct Counter,5,2.1446,0.6076
+0,High-Variance Chasing & Chaos Press,2,Dynamic State-Adaptive Buildup,1,0.871,0.4516
+0,High-Variance Chasing & Chaos Press,3,Patient Mid-Block Control,107,-1.8269,0.3842
+0,High-Variance Chasing & Chaos Press,4,Low-Block Compact Defense,5,1.3196,0.6032
+0,High-Variance Chasing & Chaos Press,5,High-Pressing Positional Play,7,-4.1334,0.3055
+1,Vertical Transition & Direct Counter,0,High-Variance Chasing & Chaos Press,5,-2.1446,0.3924
+1,Vertical Transition & Direct Counter,1,Vertical Transition & Direct Counter,214,0.0,0.5
+1,Vertical Transition & Direct Counter,2,Dynamic State-Adaptive Buildup,13,2.2593,0.6276
+1,Vertical Transition & Direct Counter,3,Patient Mid-Block Control,2,3.541,0.5914
+1,Vertical Transition & Direct Counter,4,Low-Block Compact Defense,58,3.562,0.6958
+1,Vertical Transition & Direct Counter,5,High-Pressing Positional Play,282,0.364,0.523
+2,Dynamic State-Adaptive Buildup,0,High-Variance Chasing & Chaos Press,1,-0.871,0.5484
+2,Dynamic State-Adaptive Buildup,1,Vertical Transition & Direct Counter,13,-2.2593,0.3724
+2,Dynamic State-Adaptive Buildup,2,Dynamic State-Adaptive Buildup,1378,0.0,0.5
+2,Dynamic State-Adaptive Buildup,3,Patient Mid-Block Control,0,0.0,0.5
+2,Dynamic State-Adaptive Buildup,4,Low-Block Compact Defense,178,2.5855,0.6508
+2,Dynamic State-Adaptive Buildup,5,High-Pressing Positional Play,176,0.446,0.5183
+3,Patient Mid-Block Control,0,High-Variance Chasing & Chaos Press,107,1.8269,0.6158
+3,Patient Mid-Block Control,1,Vertical Transition & Direct Counter,2,-3.541,0.4086
+3,Patient Mid-Block Control,2,Dynamic State-Adaptive Buildup,0,0.0,0.5
+3,Patient Mid-Block Control,3,Patient Mid-Block Control,294,0.0,0.5
+3,Patient Mid-Block Control,4,Low-Block Compact Defense,1,6.166,0.8552
+3,Patient Mid-Block Control,5,High-Pressing Positional Play,0,0.0,0.5
+4,Low-Block Compact Defense,0,High-Variance Chasing & Chaos Press,5,-1.3196,0.3968
+4,Low-Block Compact Defense,1,Vertical Transition & Direct Counter,58,-3.562,0.3042
+4,Low-Block Compact Defense,2,Dynamic State-Adaptive Buildup,178,-2.5855,0.3492
+4,Low-Block Compact Defense,3,Patient Mid-Block Control,1,-6.166,0.1448
+4,Low-Block Compact Defense,4,Low-Block Compact Defense,60,0.0,0.5
+4,Low-Block Compact Defense,5,High-Pressing Positional Play,208,-2.4767,0.3514
+5,High-Pressing Positional Play,0,High-Variance Chasing & Chaos Press,7,4.1334,0.6945
+5,High-Pressing Positional Play,1,Vertical Transition & Direct Counter,282,-0.364,0.477
+5,High-Pressing Positional Play,2,Dynamic State-Adaptive Buildup,176,-0.446,0.4817
+5,High-Pressing Positional Play,3,Patient Mid-Block Control,0,0.0,0.5
+5,High-Pressing Positional Play,4,Low-Block Compact Defense,208,2.4767,0.6486
+5,High-Pressing Positional Play,5,High-Pressing Positional Play,1136,0.0,0.5
